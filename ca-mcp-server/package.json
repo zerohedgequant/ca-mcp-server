@@ -1,0 +1,16 @@
+{
+  "name": "ca-mcp-server",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "MCP server skeleton for a CA: ingest client invoice/payment Excel and produce GSTR-1, GSTR-3B and TDS workings (preparer tool, human-in-the-loop).",
+  "main": "src/server.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "xlsx": "^0.18.5",
+    "zod": "^3.23.8"
+  }
+}
